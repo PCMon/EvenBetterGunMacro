@@ -157,6 +157,11 @@ v2.6.8
 ## Fixes
 - Gun store macro should now work when items are equipped.
 
-v2.6.9
+v2.6.9 (DELETED)
 ## Fixes
 - Hotfix for Jailbreak's gun store UI changes.
+
+v2.6.10
+## Changes
+- Removed 'rpgbuy' gun store option and adjusted some values to support new configuration.
+- 'Run on Startup' is no longer enabled by default.
