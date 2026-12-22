@@ -1,15 +1,8 @@
 ; Howdy ^-^
-<<<<<<< HEAD
 version := "EBGM v2.6.10"
 
 #Requires AutoHotkey v2.0
 ;@Ahk2Exe-SetVersion 2.6.10.0
-=======
-version := "EBGM v2.6.8.0"
-
-#Requires AutoHotkey v2.0
-;@Ahk2Exe-SetVersion 2.6.8.0
->>>>>>> c5da51011393548bdebe3e577446828a4ed34d63
 #SingleInstance Force
 Persistent
 
@@ -209,20 +202,12 @@ Main(Weapons, Nerf, *) { ; gunstore logic
                 Send "{Enter}"
                 CurrentSlot := SlotDest
             }
-<<<<<<< HEAD
             if SlotDest > 14 and SlotDest < 22 {
-=======
-            if SlotDest > 14 and SlotDest < 23 {
->>>>>>> c5da51011393548bdebe3e577446828a4ed34d63
                 if CurrentPage != 2 {
                     if CurrentPage = 1 {
                         SlotsToSubtract := 0
                     } else if CurrentPage = 3 {
-<<<<<<< HEAD
                         SlotsToSubtract := 21
-=======
-                        SlotsToSubtract := 22
->>>>>>> c5da51011393548bdebe3e577446828a4ed34d63
                     }
                     Loop CurrentSlot - SlotsToSubtract {
                         Send "{LEFT}"
@@ -259,20 +244,12 @@ Main(Weapons, Nerf, *) { ; gunstore logic
                 }
                 CurrentSlot := SlotDest
             }
-<<<<<<< HEAD
             if SlotDest > 21 {
-=======
-            if SlotDest > 22 {
->>>>>>> c5da51011393548bdebe3e577446828a4ed34d63
                 if CurrentPage != 3 {
                     if CurrentPage = 1 {
                         SlotsToSubtract := 0
                     } else if CurrentPage = 2 {
-<<<<<<< HEAD
                         SlotsToSubtract := 13
-=======
-                        SlotsToSubtract := 14
->>>>>>> c5da51011393548bdebe3e577446828a4ed34d63
                     }
                     Loop (CurrentSlot - SlotsToSubtract) - 1 {
                         Send "{LEFT}"
