@@ -1,7 +1,7 @@
 <h1 align="center">EvenBetterGunMacro</h1>   
 
 <p align="center">
-  <a href="https://github.com/PCMon/EvenBetterGunMacro/releases/download/v2.6.9/EBGMcomp.exe">
+  <a href="https://github.com/PCMon/EvenBetterGunMacro/releases/download/v2.6.8/EBGMcomp.exe">
     <img src="https://img.shields.io/badge/Install-blue?style=flat-square" alt="Install" width="130" height="55"/>
   </a>
 </p>
@@ -9,17 +9,19 @@
 <img width="2559" height="1439" alt="Image" src="https://github.com/user-attachments/assets/d5116d3b-adec-49c4-bc01-5dba65960c8d" />
 
 ---
-
+> [!WARNING]
+> If you recently downloaded the v2.6.9 hotfix, please downgrade to v2.6.8. The change to gunstore UI behavior was silently reverted.
+---
 ### EvenBetterGunMacro (EBGM) is a lightweight customizable AutoHotkey based program for Jailbreak. <br><br>
 
 > [!TIP]
 > EBGM features three main modules currently:
 >
-> 1. The main Gun Store Macro, for getting your loadouts in a snap.
+> 1. The main **Gun Store Macro**, for getting your loadouts in a snap.
 >
-> 2. The Vehicle Spawning Macro, for summoning any vehicle you so choose optionally with any save slot.
+> 2. The **Vehicle Spawning Macro**, for summoning any vehicle you so choose optionally with any save slot.
 >
-> 3. The Missile Auto-Buy Macro, so you're never hit with that annoying pop-up when you go to take a shot.
+> 3. The **Missile Auto-Buy Macro**, so you're never hit with that annoying pop-up when you go to take a shot.
 
 #  
 
